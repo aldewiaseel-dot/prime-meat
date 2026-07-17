@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useCart } from "@/app/context/cartcontext";
+import { useCart } from "@/app/context/CartContext";
 
 export default function CartPage() {
   const { cart } = useCart();

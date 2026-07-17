@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display } from "next/font/google";
 import "./globals.css";
-import { CartProvider } from "./context/cartcontext";
+import { CartProvider } from "./context/CartContext";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
